@@ -1,4 +1,8 @@
-# 아직 작업중
+> **🧠 Upgraded Control Kernel Available:**  
+> 본 하드웨어의 실시간 신경-촉각 반사 및 안전 제어 커널이 최신 아키텍처로 고도화되었습니다.  
+> 👉 **[fluxmesh-bionic-prosthesis-kernel](https://github.com/PJHkorea/fluxmesh-bionic-prosthesis-kernel)** *(1kHz 3D 촉각 미끄럼 감지, 32채널 sEMG 시너지 디코딩, I²t 모터 보호 탑재)*
+
+
 
 # 🧬 BioCerve-Hand: Parametric Hardware Core (v9.1)
 
